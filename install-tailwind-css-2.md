@@ -1,0 +1,1 @@
+https://web-crunch.com/posts/how-to-install-tailwind-css-2-using-ruby-on-rails
